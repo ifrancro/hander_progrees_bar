@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">handler_progrees_bar</string>
+    <string name="btnDescarga">Descargar Archivo</string>
+    <string name="btnSiguiente">Siguiente</string>
+    <string name="thread_descarga">Thread Descarga</string>
+    <string name="tv_descripcion">Para realizar la descarga del archivo, presione en el botón de la parte inferior y espere a que descargue al 100%</string>
+    <string name="tv_title">Thread Descarga</string>
+    <string name="tv_iniciando_descargar">Iniciado Descarga</string>
+    <string name="tv_descarga_completada">Descarga Completada</string>
+</resources>
